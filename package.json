@@ -1,0 +1,14 @@
+{
+  "name": "apify-eu-compliance-tech-signals-5in1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic EU Website Compliance & Tech Signals Auditor (Pre-Consent Trackers, WCAG/EAA Static Subset, Directive 2023/2673 Withdrawal Cues, EU Merchant Disclosures, AI Act Art. 50 Indication, security.txt & llms.txt)",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "license": "MIT"
+}
