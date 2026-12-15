@@ -1,0 +1,26 @@
+{
+  "title": "EU Compliance Tech Signals Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to Audit (max 500)",
+      "type": "array",
+      "description": "List of public website URLs to inspect for EU technical compliance signals.",
+      "editor": "stringList",
+      "default": [
+        "https://www.dynonode.com"
+      ]
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}
