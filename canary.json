@@ -1,0 +1,6 @@
+{
+  "eventName": "url-compliance-audited",
+  "priceUsdPerEvent": 0.025,
+  "mcpCompatible": true,
+  "testedOnRealSites": 20
+}
