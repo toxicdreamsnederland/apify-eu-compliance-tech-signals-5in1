@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-compliance-tech-signals-5in1",
+  "title": "EU Website Compliance & Tech Signals Auditor (5-in-1)",
+  "description": "Audits public EU websites for measurable technical compliance signals: pre-consent trackers, WCAG 2.2 static subset, Directive 2023/2673 withdrawal cues, EU VAT/KvK disclosures, AI Act Art. 50 cues, security.txt & llms.txt. Pay-Per-Event ($0.025/URL).",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
